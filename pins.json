@@ -1,0 +1,136 @@
+{
+ "ms": 0.6206896551724138,
+ "min_disc_gap_px": 3.92,
+ "pins": [
+  {
+   "n": 1,
+   "name": "KYIV",
+   "lat": 50.45,
+   "lon": 30.52,
+   "anchor_lat": 50.45,
+   "anchor_lon": 30.52,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 2,
+   "name": "KANIV",
+   "lat": 49.75,
+   "lon": 31.47,
+   "anchor_lat": 49.75,
+   "anchor_lon": 31.47,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 3,
+   "name": "REKO DIQ",
+   "lat": 28.99,
+   "lon": 62.44,
+   "anchor_lat": 28.99,
+   "anchor_lon": 62.44,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 4,
+   "name": "FORT HOOD",
+   "lat": 31.13,
+   "lon": -97.78,
+   "anchor_lat": 31.13,
+   "anchor_lon": -97.78,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 5,
+   "name": "FUDING",
+   "lat": 27.33,
+   "lon": 120.2,
+   "anchor_lat": 27.33,
+   "anchor_lon": 120.2,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 6,
+   "name": "HORMUZ-FUJAIRAH",
+   "lat": 25.12,
+   "lon": 56.34,
+   "anchor_lat": 25.12,
+   "anchor_lon": 56.34,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 7,
+   "name": "BANJUL",
+   "lat": 13.45,
+   "lon": -16.58,
+   "anchor_lat": 15.061,
+   "anchor_lon": -16.58,
+   "nudge_px": 1.0,
+   "in_land": true
+  },
+  {
+   "n": 8,
+   "name": "BARKIN LADI",
+   "lat": 9.53,
+   "lon": 8.89,
+   "anchor_lat": 9.53,
+   "anchor_lon": 8.89,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 9,
+   "name": "GAZA",
+   "lat": 31.5,
+   "lon": 34.47,
+   "anchor_lat": 31.5,
+   "anchor_lon": 34.47,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 10,
+   "name": "FARASAN",
+   "lat": 16.7,
+   "lon": 41.98,
+   "anchor_lat": 16.7,
+   "anchor_lon": 41.98,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 11,
+   "name": "BEIRUT",
+   "lat": 33.89,
+   "lon": 35.5,
+   "anchor_lat": 33.89,
+   "anchor_lon": 35.5,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 12,
+   "name": "DOHA",
+   "lat": 25.29,
+   "lon": 51.53,
+   "anchor_lat": 25.29,
+   "anchor_lon": 51.53,
+   "nudge_px": 0.0,
+   "in_land": true
+  },
+  {
+   "n": 13,
+   "name": "WAMENA",
+   "lat": -4.1,
+   "lon": 138.95,
+   "anchor_lat": -4.1,
+   "anchor_lon": 138.95,
+   "nudge_px": 0.0,
+   "in_land": true
+  }
+ ]
+}
